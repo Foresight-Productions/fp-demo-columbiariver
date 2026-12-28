@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<!--
+Columbia River Plumbing & Construction, Kennewick WA. Spec demo by Foresight Productions.
+Idea: a plumber's best work gets buried. The page starts in their own open trench and rises until all that is left to see is the tap.
+Motion verb: surface. You swipe down and the world drops away, because you are coming up.
+Signature moment: giant words stay put while each floor passes through them. The words sit in the dirt under their real drain pipe, then behind their real copper, then behind a real faucet.
+Material: their drone picture of an open trench, their valve room, their kitchen tap, each split into two layers so the lettering sits inside the photo.
+Fonts: Sofia Sans Extra Condensed for the big words, Sofia Sans for reading.
+Color: pale cream letters in the trench, their red elsewhere; earth oklch(0.25 0.028 55), sand oklch(0.80 0.045 75), copper oklch(0.55 0.115 45), porcelain oklch(0.955 0.004 240), their red oklch(0.53 0.21 25), ink oklch(0.21 0.015 45). The page goes back down after the opening, from porcelain to earth.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Columbia River Plumbing &amp; Construction | Kennewick, WA</title>
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<meta name="description" content="Plumbing, excavation and pool services in Kennewick, Richland, Pasco and across Central Washington. Family owned, started in 2009. Call (509) 374-4674.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#eef1f3">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Columbia River Plumbing &amp; Construction">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://foresight-productions.github.io/fp-demo-columbiariver/">
+<meta property="og:title" content="Columbia River Plumbing &amp; Construction | Kennewick, WA">
+<meta property="og:description" content="Plumbing, excavation and pool services in Kennewick, Richland, Pasco and across Central Washington. Call (509) 374-4674.">
+<meta property="og:image" content="https://foresight-productions.github.io/fp-demo-columbiariver/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Giant pale letters lying in a trench underneath white drain pipe">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Columbia River Plumbing &amp; Construction | Kennewick, WA">
+<meta name="twitter:description" content="Plumbing, excavation and pool services in Kennewick, Richland, Pasco and across Central Washington. Call (509) 374-4674.">
+<meta name="twitter:image" content="https://foresight-productions.github.io/fp-demo-columbiariver/assets/og.jpg">
+<script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.className='cine'</script>
+<link rel="preload" as="image" type="image/avif" href="assets/dig-p.avif" media="(orientation:portrait)" fetchpriority="high">
+<link rel="preload" as="image" type="image/avif" href="assets/dig-w.avif" media="(orientation:landscape)" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@800;900&family=Sofia+Sans:wght@400;600;700&display=swap">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Plumber","name":"Columbia River Plumbing & Construction","telephone":"+1-509-374-4674","url":"https://www.columbiariverplumbing.com/","foundingDate":"2009","address":{"@type":"PostalAddress","streetAddress":"532 S. Steptoe St.","addressLocality":"Kennewick","addressRegion":"WA","postalCode":"99336","addressCountry":"US"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"17:00"},"areaServed":["Kennewick","Richland","Pasco","Moses Lake","Toppenish","Ephrata","Wenatchee","Yakima"],"sameAs":["https://www.facebook.com/columbiariverplumbing/","https://www.instagram.com/cr.plumbing.construction/"]}</script>
+<style>
+:root{--earth:oklch(.25 .028 55);--deep:oklch(.19 .022 50);--sand:oklch(.80 .045 75);--copper:oklch(.46 .105 45);--porc:oklch(.955 .004 240);--red:oklch(.53 .21 25);--reddk:oklch(.47 .19 25);--ink:oklch(.21 .015 45);--bone:oklch(.965 .006 80);--cream:oklch(.965 .022 88);--big:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif;--gut:clamp(18px,5vw,76px);--nav:62px;--bar:0px}
+*{box-sizing:border-box;margin:0}
+html{background:var(--earth);scroll-padding-top:calc(var(--nav) + 12px);-webkit-text-size-adjust:100%}
+body{font:400 1.0625rem/1.5 "Sofia Sans",system-ui,sans-serif;color:var(--ink);background:var(--porc);overflow-x:clip}
+::selection{background:var(--red);color:var(--bone)}
+img{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1.5px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.on-dark :focus-visible,.on-red :focus-visible{outline-color:var(--bone)}
+h2,h3,.big{font-family:var(--big);font-weight:900;text-transform:uppercase;line-height:.84;letter-spacing:-.005em;text-wrap:balance}
+h2{font-size:clamp(3.4rem,8.4vw,7.6rem)}
+p{text-wrap:pretty;max-width:62ch}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 1.35rem;font:700 1.0625rem/1.1 "Sofia Sans",system-ui,sans-serif;text-decoration:none;border:2px solid transparent;border-radius:3px;cursor:pointer;transition:background-color .18s,color .18s,transform .18s cubic-bezier(.2,.8,.2,1)}
+.btn:active{transform:translateY(2px)}
+.red{background:var(--red);color:var(--bone)}.red:hover{background:var(--reddk)}
+.line{border-color:currentColor;background:transparent;color:inherit}.line:hover{background:var(--ink);color:var(--bone)}
+.on-dark .line:hover{background:var(--bone);color:var(--ink)}
+
+#nav{position:fixed;inset:0 0 auto;z-index:60;height:var(--nav);display:flex;align-items:center;justify-content:space-between;padding:0 var(--gut);background:var(--porc);color:var(--ink)}
+#nav .logo{display:flex;align-items:center;min-height:44px}#nav .logo img{height:46px;width:auto}
+.nav-links{display:flex;align-items:center;gap:clamp(14px,2.2vw,34px);list-style:none;padding:0}
+.nav-links a{display:flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}
+.nav-links a:hover{text-decoration:underline}
+.nav-links .tel{font:900 1.75rem/1 var(--big);color:var(--red);letter-spacing:.01em}
+.nav-toggle{display:none}
+
+/* the opening */
+#top{position:relative;background:var(--earth)}
+.scene{position:relative}
+.lv{position:relative;height:100svh;min-height:560px;overflow:clip;background:var(--earth)}
+.in{position:absolute;inset:0 0 auto;height:118%;pointer-events:none}
+.in img{width:100%;height:100%;object-fit:cover;object-position:var(--op,50% 50%)}
+.hold{position:absolute;inset:0;pointer-events:none}
+.stack{position:absolute;left:var(--gut);top:calc(var(--nav) + 3svh);font:900 var(--fs)/.755 var(--big);text-transform:uppercase;letter-spacing:-.012em;--fs:clamp(120px,(97svh - 220px)/2.42,24vw)}
+.stack span{display:block;padding-top:.045em}
+.l1 .stack{color:var(--cream)}
+.l2 .stack{color:var(--ink)}
+.l3 .stack{color:var(--red)}
+.intro{position:absolute;inset:auto 0 0;z-index:3;background:var(--deep);color:var(--bone);border-top:8px solid var(--red);padding:20px var(--gut) 24px;display:flex;align-items:center;justify-content:space-between;gap:16px 48px}
+.intro p{font-size:1.25rem;line-height:1.4;max-width:58ch}
+.acts{display:flex;gap:12px;flex-wrap:wrap;flex:none}
+.band{position:absolute;inset:auto 0 0;z-index:3;background:var(--porc);color:var(--ink);padding:20px var(--gut) 22px;border-top:8px solid var(--ink)}
+.l3 .band{border-top-color:var(--red)}
+.band p{font:900 clamp(1.7rem,3.1vw,2.9rem)/.98 var(--big);text-transform:none;max-width:none;letter-spacing:.002em}
+.cine #top{height:340svh}
+.cine .scene{position:sticky;top:0;height:100svh;min-height:560px;overflow:clip}
+.cine .lv{position:absolute;inset:0;height:auto;min-height:0;will-change:transform}
+.cine .in,.cine .hold{will-change:transform}
+.cine .l2,.cine .l3{transform:translateY(-100%)}
+.cine .l2 .hold,.cine .l3 .hold{transform:translateY(100%)}
+
+/* hours strip */
+.now{background:var(--ink);color:var(--bone);padding:16px var(--gut);display:flex;flex-wrap:wrap;gap:6px 40px;align-items:baseline;justify-content:space-between}
+.now b{font:900 1.9rem/1 var(--big)}
+.now a{display:inline-flex;align-items:center;min-height:44px}
+
+/* from the tap down */
+#need{padding:clamp(56px,8vw,112px) 0 0}
+#need h2{padding:0 var(--gut) clamp(26px,3.4vw,46px);max-width:none}
+.row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,5fr) minmax(190px,2.4fr);gap:12px clamp(20px,4vw,64px);align-items:center;padding:clamp(20px,2.2vw,32px) var(--gut)}
+.row h3{font-size:clamp(2.5rem,4.6vw,4.4rem)}
+.row .btn{width:100%}
+.r1{background:oklch(.92 .008 80)}.r2{background:oklch(.86 .028 76)}.r3{background:oklch(.78 .052 72)}
+.r4{background:oklch(.46 .068 55);color:var(--bone)}.r5{background:oklch(.36 .05 55);color:var(--bone)}.r6{background:var(--earth);color:var(--bone)}
+
+/* the list */
+#list{background:var(--porc);padding:clamp(40px,5vw,72px) var(--gut);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:18px clamp(28px,5vw,80px);align-items:center}
+#list h2{font-size:clamp(2.7rem,5vw,4.8rem)}
+fieldset{border:0;padding:0;margin:0;min-width:0}
+.ticks{display:flex;flex-wrap:wrap;gap:8px}
+.ticks label{position:relative;cursor:pointer}
+.ticks input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}
+.ticks span{display:flex;align-items:center;min-height:46px;padding:0 14px;border:2px solid var(--ink);border-radius:3px;font-weight:600;transition:background-color .15s,color .15s,border-color .15s}
+.ticks input:checked+span{background:var(--red);border-color:var(--red);color:var(--bone)}
+.ticks input:focus-visible+span{outline:3px solid var(--red);outline-offset:3px}
+.ticks label:hover span{border-color:var(--red)}
+.go{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;margin-top:16px}
+
+/* quote */
+#said{background:var(--red);color:var(--bone);padding:clamp(48px,6.4vw,92px) var(--gut)}
+#said blockquote p{font:900 clamp(2.15rem,5vw,4.7rem)/.95 var(--big);max-width:27ch}
+#said footer{margin-top:20px;font-weight:600}
+
+/* big jobs */
+#big{background:var(--earth);color:var(--bone);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+#big .hall img{width:100%;height:100%;object-fit:cover;min-height:100%}
+#big .txt{padding:clamp(52px,7vw,104px) var(--gut) clamp(52px,6vw,88px) clamp(24px,5vw,84px)}
+#big dl{margin:30px 0 30px;display:grid;grid-template-columns:1fr 1fr;gap:22px 40px}
+#big dt{font:900 2rem/1 var(--big)}#big dd{margin:4px 0 0}
+#big .two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:28px;max-width:640px}
+#big .two img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+
+/* people */
+#who{background:oklch(.14 .008 60);color:var(--bone);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+#who>picture img{width:100%;height:100%;min-height:640px;object-fit:cover;object-position:48% 30%}
+#who .cap{padding:clamp(48px,6vw,92px) clamp(24px,4vw,64px) clamp(48px,6vw,92px) var(--gut);display:grid;gap:22px;align-content:space-between}
+#who h2{font-size:clamp(3.2rem,6.4vw,6.2rem)}
+#who .cap img{width:100%;height:auto}
+
+/* back in the trench */
+#call{background:var(--earth);color:var(--bone)}
+.pit{position:relative;overflow:clip;height:min(100svh,900px)}
+.pit .in{height:100%}
+.pit a{position:absolute;left:var(--gut);top:calc((100% - 2.4*var(--fs))/2);font:900 var(--fs)/.755 var(--big);--fs:min(38svh,340px,24vw);color:var(--cream);text-decoration:none;letter-spacing:-.012em}
+.pit a span{display:block;padding-top:.045em}
+.pit a:hover{color:var(--sand)}
+.pit a:focus-visible{outline-offset:-4px}
+.ask{padding:clamp(44px,6vw,84px) var(--gut);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,6vw,96px)}
+.ask h2{font-size:clamp(3rem,6vw,5.4rem)}
+.ask address{font-style:normal;margin-top:22px;display:grid;gap:10px}
+.ask address a{display:inline-flex;align-items:center;min-height:44px}
+form{display:grid;gap:14px;align-content:start}
+form label{font-weight:700;display:grid;gap:6px}
+form input,form textarea{font:400 1.0625rem/1.4 "Sofia Sans",system-ui,sans-serif;color:var(--ink);background:var(--bone);border:2px solid var(--bone);border-radius:3px;padding:12px 14px;min-height:50px;width:100%;caret-color:var(--red)}
+form textarea{min-height:112px;resize:vertical}
+form output{display:block;font-weight:600}
+.end{border-top:1px solid oklch(.45 .04 55);padding:22px var(--gut) 30px;display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center}
+.end a{display:inline-flex;align-items:center;min-height:44px}
+#bar{display:none}
+
+@media(max-width:1000px){
+ .row{grid-template-columns:minmax(0,1fr) minmax(200px,auto)}.row h3{grid-column:1/-1}
+}
+@media(max-width:768px){
+ .nav-toggle{display:block;position:relative;z-index:2;width:48px;height:48px;margin-right:-10px;background:none;border:0;color:inherit;cursor:pointer}
+ .nav-toggle i{position:absolute;left:11px;width:26px;height:3px;background:currentColor;transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+ .nav-toggle i:first-child{top:18px}.nav-toggle i:last-child{top:27px}
+ .nav-toggle[aria-expanded=true] i:first-child{transform:translateY(4.5px) rotate(45deg)}.nav-toggle[aria-expanded=true] i:last-child{transform:translateY(-4.5px) rotate(-45deg)}
+ .nav-links{position:fixed;inset:0;z-index:1;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:10px;padding:80px var(--gut) 40px;background:var(--porc);visibility:hidden;opacity:0;transition:opacity .2s,visibility .2s}
+ .nav-links.open{visibility:visible;opacity:1}
+ .nav-links a{font:900 3.4rem/1 var(--big);text-transform:uppercase}.nav-links .tel{font-size:3.4rem}
+ #nav .logo{position:relative;z-index:2}
+ #bar{display:grid;grid-template-columns:1.25fr 1fr;position:fixed;inset:auto 0 0;z-index:50;transform:translateY(110%);transition:transform .28s cubic-bezier(.2,.8,.2,1);visibility:hidden}
+ #bar.up{transform:none;visibility:visible}
+ #bar a{display:flex;align-items:center;justify-content:center;min-height:58px;padding-bottom:env(safe-area-inset-bottom);font-weight:700;text-decoration:none;color:var(--bone);background:var(--red)}
+ #bar a+a{background:var(--ink)}
+}
+@media(orientation:portrait){
+ .stack{--fs:min(37.4vw,27svh);top:calc(var(--nav) + 2.4svh)}
+ .intro{flex-direction:column;align-items:flex-start;padding-top:16px;padding-bottom:18px}
+ .l2 .in{height:136%}
+ .pit{height:min(66svh,170vw)}
+ .pit a{--fs:min(46vw,26svh);top:4%}
+}
+@media(max-width:768px){
+ .cine .band{border-bottom:58px solid var(--ink);padding:16px var(--gut) 18px}.cine .l2 .band{border-bottom-color:var(--deep)}
+ .intro p{font-size:1.125rem}.acts{gap:8px;flex-wrap:nowrap}.acts .btn{padding:0 .8rem;font-size:1rem;white-space:nowrap}
+ .row{grid-template-columns:1fr;padding-top:20px;padding-bottom:22px;gap:8px}
+ .row .btn{width:auto;justify-self:start;margin-top:4px}
+ #list,#big,.ask,#who{grid-template-columns:minmax(0,1fr)}
+ #need{padding-top:46px}#said{padding-top:40px;padding-bottom:40px}
+ #big .txt{padding-bottom:44px}#big .two img{aspect-ratio:4/3}
+ #big .hall{order:0}#big .hall img{height:64vw;min-height:0;object-position:50% 38%}
+ #big .txt{padding-left:var(--gut);padding-top:34px}
+ #big dl{gap:18px 22px}
+ #who>picture{order:-1}#who>picture img{min-height:0;height:108vw}
+ #who .cap{padding:30px var(--gut) 40px;gap:18px}
+ .cine .now{position:relative;z-index:1;margin-top:-46px}
+ .now{gap:2px 24px;justify-content:flex-start}
+}
+@media(orientation:landscape){
+ .stack{--fs:min(15.1vw,32svh);top:calc(var(--nav) + 2.2svh);white-space:nowrap}
+ .stack span,.pit a span{display:inline}
+ .stack span+span{margin-left:.2em}
+ .l3{background:var(--porc)}
+ .l3 .in{left:auto;right:0;width:min(64vw,104svh);height:112%}
+ .l3 .band{right:auto;width:calc(100% - min(64vw,104svh));top:0;bottom:0;border:0;background:none;padding:calc(var(--nav) + 2.2svh + min(15.1vw,32svh)) 3vw 5svh var(--gut);z-index:0;display:flex;align-items:flex-end}
+ .l3 .band p{font-size:clamp(2.2rem,4.3vw,4.4rem);line-height:.92}
+ .l3::after{content:"";position:absolute;inset:auto 0 0;height:10px;background:var(--red);z-index:4}
+ .pit a{--fs:min(18.4vw,40svh);top:calc(50% - .5*var(--fs));white-space:nowrap}
+ .pit a span+span::before{content:"-"}
+}
+@media(orientation:portrait) and (min-width:600px){.stack{--fs:27vw}.l2 .in{height:152%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<nav id="nav" aria-label="Main">
+<a class="logo" href="#top"><img src="assets/logo.webp" width="360" height="253" alt="Columbia River Plumbing &amp; Construction, back to the top"></a>
+<button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="links"><i></i><i></i></button>
+<ul class="nav-links" id="links"><li><a href="#need">What you need</a></li><li><a href="#list">Make a list</a></li><li><a href="#big">Big jobs</a></li><li><a href="#who">Who we are</a></li><li><a class="tel" href="tel:+15093744674">509-374-4674</a></li></ul>
+</nav>
+<main>
+<section id="top" class="on-dark" aria-label="Under the floor, behind the door, over the sink">
+<div class="scene">
+<div class="lv l1" style="--op:40% 50%">
+ <div class="in"><picture><source media="(orientation:portrait)" type="image/avif" srcset="assets/dig-p.avif"><source media="(orientation:portrait)" srcset="assets/dig-p.webp"><source type="image/avif" srcset="assets/dig-w.avif"><img src="assets/dig-w.webp" width="2000" height="1119" fetchpriority="high" alt="White drain pipe laid out in an open sand trench, seen from straight above"></picture></div>
+ <div class="hold"><h1 class="stack"><span>Under</span><span>the</span><span>floor</span></h1></div>
+ <div class="in"><picture><source media="(orientation:portrait)" type="image/avif" srcset="assets/dig-p-x.avif"><source media="(orientation:portrait)" srcset="assets/dig-p-x.webp"><source type="image/avif" srcset="assets/dig-w-x.avif"><img src="assets/dig-w-x.webp" width="2000" height="1119" fetchpriority="high" alt=""></picture></div>
+ <div class="intro"><p>Columbia River Plumbing &amp; Construction. Plumbing, excavation and pools. Family owned in Kennewick, started in 2009.</p><div class="acts"><a class="btn red" href="tel:+15093744674">Call (509) 374-4674</a><a class="btn line" href="#need">What do you need?</a></div></div>
+</div>
+<div class="lv l2" style="--op:50% 0%">
+ <div class="in"><picture><source media="(orientation:portrait)" type="image/avif" srcset="assets/pipe-p.avif"><source media="(orientation:portrait)" srcset="assets/pipe-p.webp"><source type="image/avif" srcset="assets/pipe-w.avif"><img src="assets/pipe-w.webp" width="1632" height="1224" decoding="async" alt="Copper water lines with blue valves mounted on a wall"></picture></div>
+ <div class="hold"><p class="stack"><span>Behind</span><span>the</span><span>door</span></p></div>
+ <div class="in"><picture><source media="(orientation:portrait)" type="image/avif" srcset="assets/pipe-p-x.avif"><source media="(orientation:portrait)" srcset="assets/pipe-p-x.webp"><source type="image/avif" srcset="assets/pipe-w-x.avif"><img src="assets/pipe-w-x.webp" width="1632" height="1224" decoding="async" alt=""></picture></div>
+ <div class="band"><p>The slab gets poured over all of that. Then comes the copper.</p></div>
+</div>
+<div class="lv l3" style="--op:50% 0%">
+ <div class="in"><picture><source media="(orientation:portrait)" type="image/avif" srcset="assets/tap-p.avif"><source media="(orientation:portrait)" srcset="assets/tap-p.webp"><source type="image/avif" srcset="assets/tap.avif"><img src="assets/tap.webp" width="1500" height="2000" decoding="async" alt="Brushed steel kitchen faucet over a new sink"></picture></div>
+ <div class="hold"><p class="stack"><span>Over</span><span>the</span><span>sink</span></p></div>
+ <div class="in"><picture><source media="(orientation:portrait)" type="image/avif" srcset="assets/tap-p-x.avif"><source media="(orientation:portrait)" srcset="assets/tap-p-x.webp"><source type="image/avif" srcset="assets/tap-x.avif"><img src="assets/tap-x.webp" width="1500" height="2000" decoding="async" alt=""></picture></div>
+ <div class="band"><p>Somebody shuts the door on the copper. This is the part you get to see.</p></div>
+</div>
+</div>
+</section>
+
+<div class="now on-dark"><p><b id="open">Monday to Friday, 7 to 5</b></p><p id="hrs">Closed Saturday and Sunday</p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=532+S+Steptoe+St+Kennewick+WA+99336">532 S. Steptoe St., Kennewick</a></p></div>
+
+<section id="need">
+<h2>Start at the tap. <br>Dig from there.</h2>
+<div class="row r1"><h3>New faucet, shower or toilet</h3><p>We install fixtures, and we do the whole remodel when it turns into one: new pipe, new layout, everything to current standards.</p><a class="btn line" href="#ask" data-say="I want new fixtures: ">Tell us what goes where</a></div>
+<div class="row r2"><h3>No hot water</h3><p>We install new water heaters and replace old ones.</p><a class="btn red" href="tel:+15093744674">Call the shop</a></div>
+<div class="row r3"><h3>Something is leaking</h3><p>Emergency repairs first, then pipe repair or replacement if it needs it.</p><a class="btn red" href="tel:+15093744674">Call the shop</a></div>
+<div class="row r4 on-dark"><h3>The drain is slow</h3><p>We send a camera down the pipe to see what is wrong, then clear it.</p><a class="btn red" href="tel:+15093744674">Call the shop</a></div>
+<div class="row r5 on-dark"><h3>It is under the yard</h3><p>We do excavation too. The trench and the pipe that goes in it are one phone call.</p><a class="btn line" href="#ask" data-say="I need some digging done: ">Tell us where to dig</a></div>
+<div class="row r6 on-dark"><h3>It is a pool</h3><p>Pool services are the third thing we do. Tell us what you have, or what you want.</p><a class="btn line" href="#ask" data-say="It is about a pool: ">Ask about your pool</a></div>
+</section>
+
+<section id="list">
+<h2>More than one thing?</h2>
+<div><fieldset><legend class="sr">Tick everything that applies</legend><div class="ticks"><label><input type="checkbox" value="damp under a sink"><span>Damp under a sink</span></label><label><input type="checkbox" value="dripping faucet"><span>Faucet drips</span></label><label><input type="checkbox" value="toilet keeps running"><span>Toilet keeps running</span></label><label><input type="checkbox" value="shower swings hot and cold"><span>Shower swings hot and cold</span></label><label><input type="checkbox" value="old water heater"><span>Old water heater</span></label><label><input type="checkbox" value="leaking outdoor faucet"><span>Outdoor faucet leaks</span></label></div></fieldset>
+<div class="go"><a class="btn red" id="send" href="#ask">Put my list in the form</a><p id="count" aria-live="polite">Tick all that apply.</p></div></div>
+</section>
+
+<section id="said" class="on-red" aria-label="From a customer">
+<blockquote><p>“They relocated supply lines, installed a new laundry sink and hot water heater and stopped a pesky leak under the bathroom sink.”</p><footer>Pamela, a customer. Their business card is on her fridge.</footer></blockquote>
+</section>
+
+<section id="big" class="on-dark">
+<picture class="hall"><source type="image/avif" srcset="assets/hall-960.avif"><img src="assets/hall-960.webp" width="960" height="1280" loading="lazy" decoding="async" alt="Long mechanical room lined with insulated white pipe"></picture>
+<div class="txt">
+<h2>Schools, plants, apartments.</h2>
+<dl>
+<div><dt>Commercial</dt><dd>High-capacity systems, installed, maintained and repaired.</dd></div>
+<div><dt>Industrial</dt><dd>Plumbing for large volumes of water, chemicals and waste.</dd></div>
+<div><dt>Public works</dt><dd>City buildings and schools. Ridge View Elementary was one of ours.</dd></div>
+<div><dt>Housing</dt><dd>Multi-family buildings and farm worker housing.</dd></div>
+</dl>
+<div class="two"><picture><source type="image/avif" srcset="assets/site-666.avif"><img src="assets/site-666.webp" width="666" height="840" loading="lazy" decoding="async" alt="Pipe stubs standing out of the ground on a new building site"></picture><picture><source type="image/avif" srcset="assets/boiler-674.avif"><img src="assets/boiler-674.webp" width="674" height="890" loading="lazy" decoding="async" alt="Copper lines rising through a mechanical room"></picture></div>
+<p>Kennewick, Richland, Pasco, Moses Lake, Toppenish, Ephrata, Wenatchee, Yakima and the towns around them.</p>
+<p style="margin-top:22px"><a class="btn red" href="#ask" data-say="I have a project to bid: ">Send us your project</a></p>
+</div>
+</section>
+
+<section id="who" class="on-dark">
+<div class="cap"><h2>A husband, a&nbsp;wife and a lot of labeled boxes.</h2><p>Tanner and Desiree Lindstrom started Columbia River Plumbing &amp; Construction in 2009. It is still a family-owned small business, and everyone who works here is encouraged to treat the job as if they owned the company.</p><picture><source type="image/avif" srcset="assets/crew-800.avif"><img src="assets/crew-800.webp" width="800" height="534" loading="lazy" decoding="async" alt="Five of the crew in company sweatshirts, standing outside on a snowy day"></picture></div>
+<picture><source type="image/avif" srcset="assets/owners-800.avif 800w, assets/owners-1600.avif 1600w" sizes="(max-width:768px) 150vw, 80vw"><img src="assets/owners-1600.webp" width="1600" height="1280" loading="lazy" decoding="async" alt="A smiling couple in the shop, in front of shelves of labeled plumbing parts"></picture>
+</section>
+
+<section id="call" class="on-dark" aria-label="Call or write">
+<div class="pit" style="--op:40% 60%">
+ <div class="in"><picture><source media="(orientation:portrait)" type="image/avif" srcset="assets/dig-p.avif"><source media="(orientation:portrait)" srcset="assets/dig-p.webp"><source type="image/avif" srcset="assets/dig-w.avif"><img src="assets/dig-w.webp" width="2000" height="1119" loading="lazy" decoding="async" alt=""></picture></div>
+ <a href="tel:+15093744674" aria-label="Call 509 374 4674"><span>509</span><span>374</span><span>4674</span></a>
+ <div class="in"><picture><source media="(orientation:portrait)" type="image/avif" srcset="assets/dig-p-x.avif"><source media="(orientation:portrait)" srcset="assets/dig-p-x.webp"><source type="image/avif" srcset="assets/dig-w-x.avif"><img src="assets/dig-w-x.webp" width="2000" height="1119" loading="lazy" decoding="async" alt=""></picture></div>
+</div>
+<div class="ask" id="ask">
+<div><h2>Tell us how deep it goes.</h2><address><span>Monday to Friday, 7 AM to 5 PM. Closed Saturday and Sunday.</span><a href="https://www.google.com/maps/search/?api=1&amp;query=532+S+Steptoe+St+Kennewick+WA+99336">532 S. Steptoe St., Kennewick, WA 99336</a><a href="tel:+15093744674">(509) 374-4674</a></address></div>
+<form novalidate><label>Name<input name="name" autocomplete="name"></label><label>Phone<input name="phone" type="tel" autocomplete="tel"></label><label>What is going on?<textarea name="msg" id="msg"></textarea></label><button class="btn red" type="submit">Send it to the shop</button><output id="out"></output></form>
+</div>
+<div class="end"><p>Columbia River Plumbing &amp; Construction</p><a href="https://www.facebook.com/columbiariverplumbing/">Facebook</a><a href="https://www.instagram.com/cr.plumbing.construction/">Instagram</a><a href="#top">Back underground</a></div>
+</section>
+</main>
+<div id="bar" class="on-red"><a href="tel:+15093744674">Call (509) 374-4674</a><a href="#ask">Write to us</a></div>
+<script defer src="assets/lib/gsap.min.js"></script><script defer src="assets/lib/ScrollTrigger.min.js"></script>
+<script>
+(()=>{const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+/* menu */
+const t=$('.nav-toggle'),l=$('.nav-links'),set=o=>{l.classList.toggle('open',o);t.setAttribute('aria-expanded',o);t.setAttribute('aria-label',o?'Close menu':'Open menu');document.body.style.overflow=o?'hidden':''};
+t.onclick=()=>set(!l.classList.contains('open'));l.onclick=e=>{if(e.target.closest('a'))set(false)};
+addEventListener('keydown',e=>{if(e.key==='Escape'&&l.classList.contains('open')){set(false);t.focus()}});
+/* hours, Pacific time */
+const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',weekday:'short',hour:'numeric',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value])),h=+p.hour,wk=!/Sat|Sun/.test(p.weekday),on=wk&&h>=7&&h<17;
+$('#open').textContent=on?'Open now, until 5 PM':wk&&h<7?'Opens at 7 this morning':(p.weekday==='Fri'||!wk)&&!(p.weekday==='Sun')?'Closed. Back Monday at 7':'Closed. Back tomorrow at 7';
+$('#hrs').textContent='Monday to Friday, 7 to 5';
+/* list and form */
+const m=$('#msg');let auto='';const fill=v=>{if(m.value===auto){m.value=auto=v}else if(!m.value.includes(v.trim()))m.value+='\n'+v};
+$$('[data-say]').forEach(a=>a.addEventListener('click',()=>fill(a.dataset.say)));
+const T=$$('.ticks input'),got=()=>T.filter(i=>i.checked).map(i=>i.value);
+const say=()=>{const n=got().length;$('#count').textContent=n?n+(n>1?' things':' thing')+' on your list.':'Tick all that apply.'};T.forEach(i=>i.addEventListener('change',say));say();
+$('#send').addEventListener('click',()=>{const g=got();if(g.length)fill('My list: '+g.join(', ')+'.')});
+$('form').addEventListener('submit',e=>{e.preventDefault();$('#out').textContent='This is a preview, so the form is not connected yet. Call (509) 374-4674.'});
+/* phone bar */
+const bar=$('#bar'),ask=$('#ask');let q=0;const f=()=>{q=0;const r=ask.getBoundingClientRect();bar.classList.toggle('up',scrollY>innerHeight*.35&&r.top>innerHeight*.9)};addEventListener('scroll',()=>{if(!q)q=requestAnimationFrame(f)},{passive:true});f()})();
+addEventListener('DOMContentLoaded',()=>{const R=document.documentElement;if(!R.classList.contains('cine'))return;if(!window.gsap||!window.ScrollTrigger){R.classList.remove('cine');return}
+ document.querySelector('.intro').addEventListener('focusin',()=>{if(scrollY>innerHeight*.12)scrollTo({top:0,behavior:'instant'})});
+ gsap.registerPlugin(ScrollTrigger);ScrollTrigger.config({ignoreMobileResize:true});
+ gsap.set('.l2,.l3',{y:0,yPercent:-100});gsap.set('.l2 .hold,.l3 .hold',{y:0,yPercent:100});
+ const rise={duration:1,ease:'power1.inOut'},H=.1,room=s=>document.querySelector(s+' .in').offsetHeight-document.querySelector(s).offsetHeight;
+ gsap.timeline({defaults:{ease:'none'},scrollTrigger:{trigger:'#top',start:'top top',end:'bottom bottom',scrub:.35,invalidateOnRefresh:true}})
+  .to('.l1',{yPercent:100,...rise},H).to('.l1 .hold',{yPercent:-100,...rise},H).to('.l2',{yPercent:0,...rise},H).to('.l2 .hold',{yPercent:0,...rise},H)
+  .to('.l2',{yPercent:100,...rise},H*2+1).to('.l2 .hold',{yPercent:-100,...rise},H*2+1).to('.l3',{yPercent:0,...rise},H*2+1).to('.l3 .hold',{yPercent:0,...rise},H*2+1)
+  .to('.l1 .in',{y:()=>-room('.l1'),duration:H+1},0).fromTo('.l2 .in',{y:()=>-room('.l2')},{y:()=>-.05*room('.l2'),duration:1},H).to('.l2 .in',{y:0,duration:1+H},H+1).fromTo('.l3 .in',{y:()=>-room('.l3')},{y:0,duration:1+H*2},H*2+1);
+ document.fonts.ready.then(()=>ScrollTrigger.refresh())});
+</script>
+</body>
+</html>
